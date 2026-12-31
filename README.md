@@ -2,6 +2,8 @@
 
 **How much do our travel choices cost in emissions? A Haskell model and a web dashboard for comparing CO₂, NOₓ, PM10 and energy use from daily transport.**
 
+**[Open the dashboard](https://ganath-avinash.github.io/Traffic_Emission_Haskell/scotty-web/static/)**
+
 A team project for our Principles of Functional Languages course (February to April 2026).
 
 ## What it does
